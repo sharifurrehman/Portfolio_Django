@@ -1,0 +1,37 @@
+{% extends 'scoop_app/base.html' %}
+
+{% block content %}
+
+<div class="contact-container">
+
+```
+<h1>Contact Me</h1>
+
+{% if success %}
+    <p class="success-message">
+        Thank you for contacting me! Your message has been submitted successfully.
+    </p>
+{% endif %}
+
+{% if error %}
+    <p class="error-message">
+        Please fill all fields before submitting the form.
+    </p>
+{% endif %}
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Send Message
+    </button>
+
+</form>
+```
+
+</div>
+
+{% endblock %}

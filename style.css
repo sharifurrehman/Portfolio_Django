@@ -1,0 +1,531 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:Segoe UI,sans-serif;
+    background:#f5f6f7;
+    color:#010e1c;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#091c24;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    color:rgb(28, 27, 27);
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#fbf9f9;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:25px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:8px;
+}
+
+.navbar ul li a:hover{
+    background:#140101;
+}
+
+/* HERO */
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 10%;
+    background:linear-gradient(
+    90deg,
+    #a70c23,
+    #4f0207
+    );
+    color:white;
+}
+
+.badge{
+    background:#490404;
+    padding:10px 20px;
+    border-radius:30px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero h3{
+    color:#f9f6f6;
+    margin-bottom:25px;
+}
+
+.hero p{
+    max-width:550px;
+    line-height:1.8;
+}
+
+.hero-image img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    border:5px solid #bff4e2;
+}
+
+.buttons{
+    margin-top:30px;
+    
+}
+
+.btn{
+    background:#4ba587;
+    color:white;
+    padding:14px 28px;
+    text-decoration:none;
+    border-radius:8px;
+    margin-right:15px;
+    border:2px solid white;
+}
+
+.btn-outline{
+    border:2px solid white;
+    color:white;
+    padding:12px 28px;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+/* COMMON */
+
+.section{
+    padding:80px 10%;
+    background:#fbfafa;
+}
+
+.section h2{
+    font-size:45px;
+    color: rgb(29, 27, 27);
+}
+
+.line{
+    width:60px;
+    height:4px;
+    background:#4ba587;
+    margin:15px 0 40px;
+}
+
+
+/* ABOUT */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.card{
+    background:rgb(239, 196, 196);
+    padding:25px;
+    border-left:5px solid #4ba587;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+}
+
+/* EDUCATION */
+
+.edu-card{
+    background:rgb(239, 196, 196);
+    padding:30px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+     max-width:800px;
+}
+
+/* SKILLS */
+
+.skill{
+    background:rgb(239, 196, 196);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+     max-width:800px;
+}
+
+.skill-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+
+.progress{
+    height:12px;
+    background:#fdfbfb;
+    border-radius:15px;
+}
+
+.progress-fill{
+    height:12px;
+    background:#4ba587;
+    border-radius:15px;
+}
+.progress-fill{
+    height:12px;
+    background:#4ba587;
+    border-radius:15px;
+}
+/* PROJECTS */
+
+.project-hero{
+    background:#a10909;
+    color:white;
+    padding:70px 10%;
+    text-align:center;
+}
+.project-card{
+    background:rgb(239, 196, 196);   
+    color:rgb(24, 23, 23);
+    padding:25px;
+    border-radius:15px;
+}
+
+.project-grid{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    background:rgb(251, 250, 250);
+}
+div.project-grid{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    background:rgb(252, 252, 252);
+    margin-top:20px;
+    max-width:800px;
+    
+}
+
+
+.project-card h3{
+    margin-bottom:10px;
+    background:#f8f8f8;
+}
+
+.project-card p{
+    margin-bottom:15px;
+    line-height:1.6;
+    background:#fffeff;
+    margin-top:10px;
+}
+
+.project-btn{
+    display:inline-block;
+    background:#086005;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:600;
+    border:2px solid white;
+    
+}
+
+.project-btn:hover{
+    background:#f3d2da;
+} 
+
+/* CONTACT */
+
+.contact-section{
+    padding:80px 10%;
+}
+
+.contact-section h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#4ba587;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-image{
+    margin-top:40px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.about-grid{
+    grid-template-columns:1fr;
+}
+
+.project-grid{
+    grid-template-columns:1fr;
+    background:#f8d9d9;
+}
+
+}
+body{
+    font-family: Arial;
+    margin:0;
+    padding:0;
+}
+
+
+nav{
+    background:rgb(22, 5, 11);
+    padding:15px;
+    text-align:center;
+    
+}
+
+nav a{
+    display:inline-block;
+    background:#240402;
+    color:rgb(252, 250, 250);
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:500;
+    border:2px solid white;
+   
+}
+
+
+h1{
+    color:rgb(253, 253, 254);
+}
+
+img{
+    border-radius:50%;
+}
+/* Contact Form Styling */
+
+
+
+.contact-container{
+    max-width:500px;
+    margin:40px auto;
+    padding:15px;
+}
+
+.contact-container h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#ffffff;
+}
+
+.success-message{
+    text-align:center;
+    color:#4ade80;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.error-message{
+    text-align:center;
+    color:#fb7185;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.contact-container form{
+    background:#35010b;
+    padding:18px;
+    border-radius:15px;
+    border:2px solid #4ba587;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+.contact-container form p{
+    margin-bottom:12px;
+}
+
+.contact-container label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+    color:white;
+}
+
+.contact-container input,
+.contact-container textarea{
+    width:100%;
+    padding:10px;
+    border:2px solid #ff9ec4;
+    border-radius:10px;
+    background:#140101;
+    color:white;
+    font-size:14px;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus{
+    outline:none;
+    border-color:#4ba587;
+    box-shadow:0 0 8px rgba(75,165,135,.5);
+}
+
+.contact-container textarea{
+    min-height:100px;
+    resize:vertical;
+}
+
+.contact-container button{
+    width:100%;
+    padding:12px;
+    border:2px solid white;
+    border-radius:10px;
+    background:linear-gradient(90deg,#4ba587,#ff9ec4);
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.contact-container button:hover{
+    opacity:.9;
+    transform:translateY(-2px);
+}
+.career-section{
+    background:#071c28;
+    color:white;
+    padding:50px 10%;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+.career-left h2{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.line{
+    width:60px;
+    height:4px;
+    background:#34d399;
+    margin:15px 0;
+}
+
+.subtitle{
+    color:#34d399;
+    margin-bottom:40px;
+}
+
+.career-left p{
+    font-size:20px;
+    line-height:1.8;
+    color:#cbd5e1;
+    margin-bottom:25px;
+}
+
+.connect-btn{
+    display:inline-block;
+    background:#34d399;
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:8px;
+    font-weight:600;
+    margin-top:20px;
+}
+
+.connect-btn:hover{
+    opacity:.9;
+     border:2px solid white;
+}
+
+.career-right{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.info-card{
+    background:#102938;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:14px;
+    padding:25px;
+    font-size:18px;
+    color:#dbeafe;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.info-card strong{
+    color:white;
+}
+
+@media(max-width:768px){
+
+    .career-section{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .career-left h2{
+        font-size:36px;
+    }
+
+}

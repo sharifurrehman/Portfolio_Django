@@ -1,0 +1,238 @@
+{% extends 'scoop_app/base.html' %}
+{% load static %}
+
+
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="badge">
+            👋 WELCOME TO MY PORTFOLIO
+        </span>
+
+        <h1>Sharif ur Rehman</h1>
+
+        <h3>
+            Python Developer |
+            Django Developer |
+            Web Developer
+        </h3>
+
+        <p>
+            I'm a passionate student developer building clean,
+            functional web applications using Python and Django.
+            I love turning ideas into real digital products.
+        </p>
+
+        <div class="buttons">
+            <a href="{% url 'projects' %}" class="btn">View Projects</a>
+            <a href="{% url 'contact' %}" class="btn-outline">Contact Me</a>
+        </div>
+
+    </div>
+
+        <div class="hero-image">
+            <img src="{% static 'scoop_app/images/profile.jpg' %}" 
+     alt="Sharif ur Rehman Profile Photo">
+        </div>
+
+</section>
+
+
+<section class="section">
+
+    <h2>About Me</h2>
+    <div class="line"></div>
+
+    <div class="about-grid">
+
+        <div>
+            <p>
+                Hi! I'm Sharif ur Rehman, a Bs Artificial Intelligence student
+                based in Karachi, Pakistan.
+            </p>
+
+            <p>
+                I started my coding journey with Python and quickly
+                fell in love with Django's elegant philosophy.
+            </p>
+
+            <p>
+                When I'm not coding, you'll find me reading tech blogs,
+                experimenting with graphic design, or helping juniors.
+            </p>
+        </div>
+
+        <div>
+
+            <div class="card">
+                <h4>🎓 EDUCATION</h4>
+                <p>BS Artificial Intelligence - SMI University</p>
+            </div>
+
+            <div class="card">
+                <h4>💡 INTERESTS</h4>
+                <p>Python, Django, Graphic Design, UI/UX</p>
+            </div>
+
+            <div class="card">
+                <h4>🎯 CAREER GOAL</h4>
+                <p>Become a professional Django Backend Developer.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <h2>Education</h2>
+    <div class="line"></div>
+
+    <div class="edu-card">
+        <h3>Bachelor of Artificial Intelligence</h3>
+        <p>SMI University</p>
+        <span>2025- Present</span>
+    </div>
+
+    <div class="edu-card">
+        <h3>Intermediate</h3>
+        <p>Govt Degree Science College Karachi</p>
+        <span>2022 - 2024</span>
+    </div>
+
+    <div class="edu-card">
+        <h3>Matric</h3>
+        <p>Karachi Model School</p>
+        <span>2010 - 2021</span>
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <h2>Skills</h2>
+    <div class="line"></div>
+
+    <div class="skill">
+
+        <div class="skill-top">
+            <span>Python</span>
+            <span>90%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-fill" style="width:90%"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-top">
+            <span>Django</span>
+            <span>85%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-fill" style="width:85%"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-top">
+            <span>Graphic Designing</span>
+            <span>60%</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-fill" style="width:60%"></div>
+        </div>
+
+    </div>
+    {% for skill in skills %}
+
+<div class="skill">
+
+    <div class="skill-top">
+        <span>{{ skill.name }}</span>
+        <span>{{ skill.percentage }}%</span>
+    </div>
+
+    <div class="progress">
+        <div class="progress-fill"
+             style="width: {{ skill.percentage }}%;">
+        </div>
+    </div>
+
+</div>
+
+{% endfor %}
+
+
+</section>
+<section class="career-section">
+
+    <div class="career-left">
+
+        <h2>Career Goal</h2>
+
+        <div class="line"></div>
+
+        <p class="subtitle">
+            Where I'm headed.
+        </p>
+
+        <p>
+            My goal is to become a skilled Django backend developer who builds
+            scalable, clean, and maintainable web applications.
+        </p>
+
+        <p>
+            In the near term, I want to master Django REST Framework,
+            learn deployment, and work on real-world web projects.
+        </p>
+
+        <a href="{% url 'contact' %}" class="connect-btn">
+            Let's Connect
+        </a>
+
+    </div>
+
+    <div class="career-right">
+
+        <div class="info-card">
+            🚀 <strong>Fast Learner</strong> —
+            Able to pick up new technologies quickly.
+        </div>
+
+        <div class="info-card">
+            🔍 <strong>Detail-Oriented</strong> —
+            I care about clean code and proper structure.
+        </div>
+
+        <div class="info-card">
+            🤝 <strong>Team Player</strong> —
+            Comfortable working with others.
+        </div>
+
+        <div class="info-card">
+            💡 <strong>Problem Solver</strong> —
+            Enjoy finding efficient solutions.
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
